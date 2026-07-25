@@ -14,6 +14,6 @@ public class HelloApplication {
 
     @GetMapping("/")
     public String hello() {
-        return "Hello from CI/CD pipeline!";
+        return "Hello from CI/CD pipeline! - Updated via automated pipeline";
     }
 }
